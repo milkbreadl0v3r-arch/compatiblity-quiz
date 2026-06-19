@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Compatibility Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.google.com/share?selection.family=Fleur+De+Leah" rel="stylesheet">
+  <link href="https://fonts.google.com/share?selection.family=Fleur+De+Leah|Lacquer" rel="stylesheet">
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <div class="container">
+
+    <section class="intro-section active" id="introSection">
+      <div class="quiz-title">Compatibility Quiz</div>
+      <div class="subtitle">How compatible are you with a February-born person?</div>
+
+      <div class="intro-text">
+        <strong>Quiz Introduction</strong><br><br>
+        A lot of people think of compatibility as something fixed and formulatic. If you are worried about how compatible you are with a person born in February, this quiz may help and make you think about whether your values are really in sync.
+      </div>
+
+      <input type="text" class="name-input" id="userName" placeholder="Enter Your Name">
+
+      <button class="start-button" id="startButton">Start the Quiz »</button>
+
+      <div class="credit">By anonymous</div>
+    </section>
+
+    <section class="quiz-section" id="quizSection" aria-hidden="true">
+      <div class="progress"><span id="currentQuestion">1</span> / 5</div>
+
+      <div class="question-container">
+        <div class="question-text" id="questionText"></div>
+        <div class="options" id="optionsContainer"></div>
+      </div>
+
+      <button class="next-button" id="nextButton" disabled>Next »</button>
+    </section>
+
+    <section class="loading-section" id="loadingSection" aria-hidden="true">
+      <div class="loading-container">
+        <div class="cute-loader" aria-hidden="true"></div>
+        <div class="loading-text">getting your results!! this is totally a quiz still..!!</div>
+        <div class="timer"><span id="timerCount">8</span>s</div>
+      </div>
+    </section>
+  </div>
+
+  <div id="confessionReveal" class="confession-reveal hidden" aria-hidden="true">
+    <div class="confession-bg" aria-hidden="true"></div>
+
+    <div class="confession-panel" role="dialog" aria-label="A confession letter">
+    
+      <div class="letter-bg" aria-hidden="true"></div>
+
+      <div class="confession-content">
+    
+
+  <script src="script.js"></script>
+</body>
+</html>
